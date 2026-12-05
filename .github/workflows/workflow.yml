@@ -17,7 +17,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  MEMCACHED1: '1.6.45'
+  MEMCACHED1: '1.6.46'
   MEMCACHED_MEMORY: 16
   MEMCACHED_THREADS: 2
   MEMCACHED_MAX_CONNECTIONS: 128
